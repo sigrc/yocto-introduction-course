@@ -1,0 +1,1 @@
+The runtime dynamic loader will find 'libmessage.so' with $ORIGIN, meaning the shared library must be in the same folder as 'hello' in order for the program to run.
